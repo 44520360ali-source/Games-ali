@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بازی‌های من</title>
+<style>
+body {
+background:#071525;
+color:#00eaff;
+font-family:tahoma;
+text-align:center;
+padding:35px 15px;
+}
+.box {
+max-width:350px;
+margin:auto;
+padding:25px;
+border:1px solid #00eaff;
+border-radius:20px;
+box-shadow:0 0 20px #007bff;
+}
+button {
+width:90%;
+padding:15px;
+margin:10px;
+border:0;
+border-radius:10px;
+background:#00cfff;
+color:#071525;
+font-size:16px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>🎮 بازی‌های من</h2>
+<p>یک بازی انتخاب کن:</p>
+<div id="games"></div>
+</div>
+
+<script>
+const games = [
+{
+name:"🚌 اتوبوس بازی سه بعدی",
+link:"https://playhop.com/fa/app/bus-simulator-3d-194148"
+}
+];
+
+let page = document.getElementById("games");
+
+games.forEach(game => {
+let btn = document.createElement("button");
+btn.textContent = game.name;
+
+btn.addEventListener("click", function() {
+window.location.assign(game.link);
+});
+
+page.appendChild(btn);
+});
+</script>
+
+</body>
+</html>
